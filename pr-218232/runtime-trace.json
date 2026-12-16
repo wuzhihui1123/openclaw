@@ -1,0 +1,3004 @@
+{
+  "syntheticSessionKey": "agent:main:main:chat:0:fs:example:",
+  "after": {
+    "mode": "after",
+    "capturedAt": "2026-12-16T17:25:49.361Z",
+    "viewport": "1440x900",
+    "steps": [
+      {
+        "step": "initial-load",
+        "url": "http://127.0.0.1:18899/chat/main"
+      },
+      {
+        "step": "chat-click",
+        "pathname": "/chat/main/main/chat/0/fs/example/~empty"
+      },
+      {
+        "step": "chat-after-reload",
+        "pathname": "/chat/main/main/chat/0/fs/example/~empty",
+        "screenshot": "after-chat.png"
+      },
+      {
+        "step": "dashboard-open",
+        "pathname": "/dashboard/main/main/chat/0/fs/example/~empty"
+      },
+      {
+        "step": "dashboard-after-reload",
+        "pathname": "/dashboard/main/main/chat/0/fs/example/~empty",
+        "screenshot": "after-dashboard.png"
+      }
+    ],
+    "wsEvents": [
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "9:9e5fa6b1-a689-4516-8f98-dd35cbd600db",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "9:9e5fa6b1-a689-4516-8f98-dd35cbd600db",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "37:657173b2-2008-443f-8354-7fa3bd9b5fe1",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "37:657173b2-2008-443f-8354-7fa3bd9b5fe1",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "45:0a186ed9-c61d-4794-ba9d-6e0903276c5f",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "57:ee58b855-3e3e-4565-945a-5e22880b1198",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main:chat:0:fs:example:",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "57:ee58b855-3e3e-4565-945a-5e22880b1198",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "50:bdb361bd-adda-41e1-b8fa-0fb77ee463dd",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "65:f1c9e4cb-1100-4018-b177-9e402692faca",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "26:06bd7239-91c3-4ac3-9379-84194a36e703",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "19:ee87de44-822b-456f-8432-4a10b13d9f55",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "26:06bd7239-91c3-4ac3-9379-84194a36e703",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "28:7cefe8d0-9a81-42f4-8342-bc9b19b0d351",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "43:49e3607e-cc56-4e2c-a536-71cace5fc8e3",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main:chat:0:fs:example:",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "43:49e3607e-cc56-4e2c-a536-71cace5fc8e3",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "45:11c0369c-16dd-481d-815f-ce2e8a327073",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "13:e1c7a97d-805f-42d5-a52c-3103b4db1922",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "27:11306eda-c3ff-4c32-93a9-1fe33b718203",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "31:b25a8e70-f883-4355-9f41-19eeb8e3d401",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "39:ac94e848-cca9-48b0-98d4-8b00bb29f9b8",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main:chat:0:fs:example:",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "31:b25a8e70-f883-4355-9f41-19eeb8e3d401",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "39:ac94e848-cca9-48b0-98d4-8b00bb29f9b8",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "46:fdcfa40f-ef9c-41a0-bba5-a236f4dab922",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "13:206731ef-94f3-4644-9586-3930f3ed5f91",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "27:0d935103-ee83-46ad-afa8-91cc532d4637",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "31:48778671-ede1-45b4-82a9-0e1d84ebba64",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "39:ba7e7f08-cbda-40a4-9847-eac4db162adc",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main:chat:0:fs:example:",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "31:48778671-ede1-45b4-82a9-0e1d84ebba64",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "39:ba7e7f08-cbda-40a4-9847-eac4db162adc",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "46:c92e368a-49a4-4fce-83be-fee59ad60c7e",
+        "ok": true,
+        "error": null,
+        "sessionKey": "agent:main:main:chat:0:fs:example:",
+        "totalMessages": null,
+        "sessionCount": null
+      }
+    ],
+    "consoleIssues": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ],
+    "pageErrors": []
+  },
+  "before": {
+    "mode": "before",
+    "capturedAt": "2026-12-16T17:28:47.828Z",
+    "viewport": "1440x900",
+    "steps": [
+      {
+        "step": "initial-load",
+        "url": "http://127.0.0.1:18899/chat/main"
+      },
+      {
+        "step": "before-sidebar-click",
+        "pathname": "/chat",
+        "screenshot": "before-chat.png",
+        "renderedTextExcerpt": "Skip to main content\nAutomations\nCustomize\nUsage\n0 notifications\nO\nOwner\nSessions\nTrailing-Colon Demo Conversation\nConnected\nTrailing-Colon Demo Conversation\n5m\ngateway-owner\nG"
+      },
+      {
+        "step": "before-direct-tilde-empty-url",
+        "pathname": "/chat/main/main/chat/0/fs/example/~empty",
+        "renderedTextExcerpt": "Skip to main content\nAutomations\nCustomize\nUsage\n0 notifications\nO\nOwner\nSessions\nmain:chat:0:fs:example:~empty\nTrailing-Colon Demo Conversation\nmain:chat:0:fs:example:~empty\nSkip to message composer\nNo messages yet\nChoose an account or set up a local model to send messages. Try /models or /help.\nSet up a model\nChat composer\nMessage Assistant\nDefault\nSet up a model\nConnected"
+      }
+    ],
+    "wsEvents": [
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "9:a41ae7ab-7b3d-4816-bf2b-e51ef60a6b6c",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "9:a41ae7ab-7b3d-4816-bf2b-e51ef60a6b6c",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "38:30ee7017-5780-40fd-a502-548a8608f600",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "38:30ee7017-5780-40fd-a502-548a8608f600",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "25:082c54cb-8125-4b88-ab39-6f7597efd046",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "sidebar",
+          "source": "sidebar",
+          "includeGlobal": true,
+          "includeUnknown": true,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 200,
+          "includeDerivedTitles": true,
+          "includeLastMessage": true,
+          "ownerFirst": true,
+          "agentId": "main"
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "22:8c0cf52a-6d86-49f1-9007-bfe625e86e20",
+        "ok": false,
+        "error": {
+          "code": "INVALID_REQUEST",
+          "message": "No session found: agent:main:main:chat:0:fs:example:~empty"
+        },
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": null
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "25:082c54cb-8125-4b88-ab39-6f7597efd046",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 1
+      },
+      {
+        "direction": "sent",
+        "type": "req",
+        "id": "37:96291c61-97da-4605-9146-78363ce66fe0",
+        "method": "sessions.list",
+        "params": {
+          "rowMode": "compact",
+          "source": "chat-pane",
+          "includeGlobal": false,
+          "includeUnknown": false,
+          "configuredAgentsOnly": true,
+          "excludeDock": true,
+          "limit": 10000,
+          "spawnedBy": "agent:main:main:chat:0:fs:example:~empty",
+          "ifRowsRevision": ""
+        }
+      },
+      {
+        "direction": "recv",
+        "type": "res",
+        "id": "37:96291c61-97da-4605-9146-78363ce66fe0",
+        "ok": true,
+        "error": null,
+        "sessionKey": null,
+        "totalMessages": null,
+        "sessionCount": 0
+      }
+    ],
+    "consoleIssues": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "[openclaw] route navigation failed {type: notFound, data: Object}"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ],
+    "pageErrors": []
+  }
+}
